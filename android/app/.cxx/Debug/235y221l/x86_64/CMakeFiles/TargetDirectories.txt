@@ -1,0 +1,2 @@
+D:/Second Year/Flutter Projects/notes/android/app/.cxx/Debug/235y221l/x86_64/CMakeFiles/edit_cache.dir
+D:/Second Year/Flutter Projects/notes/android/app/.cxx/Debug/235y221l/x86_64/CMakeFiles/rebuild_cache.dir
