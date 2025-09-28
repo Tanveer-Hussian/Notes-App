@@ -4,13 +4,20 @@ A cross-platform Flutter Notes Application to create, edit, and manage your note
 Supports Android, iOS, Web, and Desktop (Windows, Linux, macOS).
 
 
+
 🚀 Features
 
+
 ✍️ Create, edit, and delete notes
+
 🗂 Organize notes in a clean interface
-🔍 Search functionality (planned / if implemented)
+
+🔍 Search functionality 
+
 💾 Local storage for offline access
+
 🌐 Cross-platform support (mobile, web, desktop)
+
 🎨 Responsive and modern UI
 
 
@@ -18,5 +25,7 @@ Supports Android, iOS, Web, and Desktop (Windows, Linux, macOS).
 🛠 Tech Stack
 
 Flutter
+
 Dart
+
 SQflite
