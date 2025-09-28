@@ -1,16 +1,27 @@
-# notes
+📒 Notes App
 
-A new Flutter project.
+A cross-platform Flutter Notes Application to create, edit, and manage your notes with a clean UI and smooth performance.
+Supports Android, iOS, Web, and Desktop (Windows, Linux, macOS).
 
-## Getting Started
+🚀 Features
 
-This project is a starting point for a Flutter application.
+✍️ Create, edit, and delete notes
 
-A few resources to get you started if this is your first Flutter project:
+🗂 Organize notes in a clean interface
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🔍 Search functionality (planned / if implemented)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+💾 Local storage for offline access
+
+🌐 Cross-platform support (mobile, web, desktop)
+
+🎨 Responsive and modern UI
+
+
+🛠 Tech Stack
+
+Flutter
+
+Dart
+
+SQflite
